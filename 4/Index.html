@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Notas</title>
+    </head>
+    <body>
+        <h1>Situação do Aluno</h1>
+
+        <input type="number" id="nota">
+
+        <button onclick="verificar()">Verificar</button>
+        <h2 id="resultado"></h2>
+        <script>
+            function verificar(){
+                let nota = 
+                Number(document.getElementById("nota").value)
+                if(nota >= 7){
+                    document.getElementById("resultado").innerHTML = "Aprovado"
+                
+                }
+                else if(nota >= 5){
+                    document.getElementById("resultado").innerHTML = "Recuperação"
+                }
+                else{
+                    document.getElementById("resultado").innerHTML = "Reprovado"
+                }
+            }
+        </script>
+    </body>
+</html>

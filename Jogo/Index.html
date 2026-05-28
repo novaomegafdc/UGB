@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Jogo de Adivinhação</title>
+    </head>
+    <body>
+        <h1>Jogo ded Adivinhação</h1>
+        <input type="number" id="numero" placeholder="Digite um número">
+        <button onclick="verificar()">Verificar</button>
+        <h2 id="resultado"></h2>
+        <script>
+            let numeroSecreto = Math.floor(Math.random() * 10) + 1
+            function verificar(){
+                let numero = Number(document.getElementById("numero").value)
+                if(numero == numeroSecreto){
+                    document.getElementById("resultado").innerHTML = "Você acertou!"
+                }
+                else{
+                    document.getElementById("resultado").innerHTML = "Você errou! O número era " + numeroSecreto
+                }
+            }
+        </script>
+    </body>
+</html>

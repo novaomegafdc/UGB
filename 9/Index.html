@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Primos</title>
+    </head>
+    <body>
+        <h1>Números Primos</h1>
+        <button onclick="mostrar()">Mostar</button>
+        <h2 id="resultado"></h2>
+        <script>
+            function mostrar(){
+                let resultado = ""
+                for(let numero = 1; numero <= 100; numero++){
+                    let primo = true
+                    if(numero < 2){
+                        primo = false
+                    }
+                    for(let i = 2; i < numero; i++){
+                        if(numero % i == 0){
+                            primo = false
+                        }
+                    }
+                    if(primo){
+                        resultado += numero + " "
+                    }
+                }
+                document.getElementById("resultado").innerHTML = resultado
+            }
+        </script>
+    </body>
+</html>

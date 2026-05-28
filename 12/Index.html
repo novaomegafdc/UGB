@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Fibonacci</title>
+    </head>
+    <body>
+        <h1>Fibonacci</h1>
+        <button onclick="mostrar()">Mostar</button>
+        <h2 id="resultado"></h2>
+        <script>
+            function mostrar(){
+                let resultado = ""
+                let a = 0
+                let b = 1
+                for(let i = 0; i < 10; i++){
+                    resultado += a + " "
+                    let proximo = a + b
+                    a = b
+                    b = proximo
+                }
+                document.getElementById("resultado").innerHTML = resultado
+            }
+        </script>
+    </body>
+</html>

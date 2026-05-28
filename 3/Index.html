@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Idade</title>
+    </head>
+    <body>
+        <h1>Classificação</h1>
+
+        <input type="number" id="idade">
+
+        <button onclick="classificar()">Ver</button>
+
+        <h2 id="resultado"></h2>
+        <script>
+            function classificar(){
+                let idade = 
+                Number(document.getElementById("idade").value)
+                if(idade <= 12){
+                document.getElementById("resultado").innerHTML = "Criança"
+                }
+                else if(idade <= 17){
+                document.getElementById("resultado").innerHTML = "Adolescente"
+                }
+                else if(idade <= 59){
+                document.getElementById("resultado").innerHTML = "Adulto"
+                }
+                else{
+                document.getElementById("resultado").innerHTML = "Idoso"
+                }
+            }
+        </script>
+    </body>
+</html>

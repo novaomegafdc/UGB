@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Caixa Eletrônico</title>
+    </head>
+    <body>
+        <h1>Caixa Eletrônico</h1>
+        <input type="number" id="valor" placeholder="Digite o valor do saque">
+        <button onclick="sacar()">Sacar</button>
+        <h2 id="resultado"></h2>
+        <script>
+            function sacar(){
+                let valor = Number(document.getElementById("valor").value)
+                let notas100 = Math.floor(valor / 100)
+                valor = valor % 100
+                let notas50 = Math.floor(valor / 50)
+                valor = valor % 50 
+                let notas20 = Math.floor(valor / 20)
+                valor = valor % 20
+                let notas10 = Math.floor(valor / 10)
+                
+                document.getElementById("resultado").innerHTML = 
+                "Notas de 100: " + notas100 + "<br>" +
+                "Notas de 50: " + notas50 + "<br>" +
+                "Notas de 20: " + notas20 + "<br>" +
+                "Notas de 10: " + notas10 
+            }
+        </script>
+    </body>
+</html>

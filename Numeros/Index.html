@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Organizador de Números</title>
+    </head>
+    <body>
+        <h1>Organizador de Números</h1>
+        <input type="text" id="numeros"
+        placeholder="Digite números separados por vírgula">
+        <button onclick="organizar()">Organizar</button>
+        <h2 id="crescente"></h2>
+        <h2 id="decrescente"></h2>
+        <script>
+            function organizar(){
+                let entrada = document.getElementById("numeros").value
+                let lista = entrada.split(",")
+                lista = lista.map(Number)
+                let crescente = [...lista].sort(function(a,b){
+                    return a - b
+                })
+                let decrescente = 
+                [...lista].sort(function(a,b){
+                    return b - a
+                })
+                document.getElementById("crescente").innerHTML = 
+                "Ordem crescente:" + crescente 
+                document.getElementById("decrescente").innerHTML =
+                "Ordem decrescente: " + decrescente
+            }
+        </script>
+    </body>
+</html>
